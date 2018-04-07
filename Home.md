@@ -42,10 +42,10 @@ You can use:
 
 ## Iterators
 Four type of iterators (random_access_iterator) are available:
-* jfet::real_array<T>::iterator using **begin()** and **end()** methods
-* jfet::real_array<T>::const_iterator using **cbegin()** and **cend()** methods
-* jfet::real_array<T>::reverse_iterator using **rbegin()** and **rend()** methods
-* jfet::real_array<T>::const_reverse_iterator using **crbegin()** and **crend()** methods
+* jfet::real_array::iterator using **begin()** and **end()** methods
+* jfet::real_array::const_iterator using **cbegin()** and **cend()** methods
+* jfet::real_array::reverse_iterator using **rbegin()** and **rend()** methods
+* jfet::real_array::const_reverse_iterator using **crbegin()** and **crend()** methods
 
 ## Rule of five
 Yes, you can count on the power of move semantics
