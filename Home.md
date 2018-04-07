@@ -52,11 +52,11 @@ Yes, you can count on the power of move semantics
 
 ## P.S.
 You can use:
-* 'jfet::char_array' instead of 'jfet::real_array<char>'
-* 'jfet::string_array' instead of 'jfet::real_array<string>'
-* 'jfet::int_array' instead of 'jfet::real_array<int>'
-* 'jfet::float_array' instead of 'jfet::real_array<float>'
-* 'jfet::double_array' instead of 'jfet::real_array<double>'
+* `jfet::char_array` instead of `jfet::real_array<char>`
+* `jfet::string_array` instead of `jfet::real_array<string>`
+* `jfet::int_array` instead of `jfet::real_array<int>`
+* `jfet::float_array` instead of `jfet::real_array<float>`
+* `jfet::double_array` instead of `jfet::real_array<double>`
 
 Note that jfet::real_array transfers its constness to the contained objects, therefore elements inserted in a const real_array are not editable. 
 
